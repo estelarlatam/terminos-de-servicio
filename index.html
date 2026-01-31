@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos de Servicio - Estelar Latam</title>
+    <!-- Favicon oficial de Estelar Latam -->
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/estelarlatam/website/refs/heads/main/resources/logo-oficial-de-estelar-latam.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/estelarlatam/website/refs/heads/main/resources/logo-oficial-de-estelar-latam.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-gradient: linear-gradient(90deg, #00c6ff 0%, #0072ff 25%, #7b2cbf 75%, #ff006e 100%);
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a4a68;
+            --bg-body: #ffffff;
+            --bg-section: #f8f9fa;
+            --border-color: #e0e0e0;
+            --link-color: #0072ff;
+            --warning-color: #dc3545;
+            --spain-red: #aa151b;
+            --spain-yellow: #f1bf00;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Header con gradiente - Estilo REALITY */
+        .legal-header {
+            background: var(--primary-gradient);
+            padding: 40px 20px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .legal-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .header-logo-container {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 20px;
+        }
+
+        .header-logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px;
+        }
+
+        .brand-text {
+            font-size: 2rem;
+            font-weight: 300;
+            color: white;
+            letter-spacing: 4px;
+            margin-top: 16px;
+            text-transform: uppercase;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .brand-text span {
+            font-weight: 700;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            color: white;
+            font-weight: 300;
+            position: relative;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Contenido legal */
+        .legal-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px;
+            background: white;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .spain-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--spain-red) 0%, var(--spain-yellow) 50%, var(--spain-red) 100%);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(170, 21, 27, 0.3);
+        }
+
+        article {
+            margin-bottom: 50px;
+        }
+
+        .article-header {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .article-number {
+            color: var(--link-color);
+            font-weight: 300;
+            font-size: 1.2rem;
+        }
+
+        .article-content {
+            padding-left: 0;
+        }
+
+        .clause {
+            margin-bottom: 20px;
+            text-align: justify;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .clause-number {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-right: 8px;
+        }
+
+        .sub-clause {
+            margin-left: 40px;
+            margin-top: 12px;
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .sub-clause::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 6px;
+            height: 6px;
+            background: var(--link-color);
+            border-radius: 50%;
+        }
+
+        .sub-clause-label {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-right: 8px;
+        }
+
+        .highlight-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #856404;
+            font-size: 0.95rem;
+        }
+
+        .eu-notice {
+            background: #e8f4f8;
+            border-left: 4px solid #003399;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .eu-notice p {
+            margin: 0;
+            color: #003399;
+            font-size: 0.95rem;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        em {
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        /* Lista de definiciones */
+        .definition-list {
+            margin: 20px 0;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        .definition-list li {
+            margin-bottom: 16px;
+            padding-left: 30px;
+            position: relative;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .definition-list li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--link-color);
+            font-weight: bold;
+        }
+
+        .term {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Footer legal */
+        .legal-footer {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 2px solid var(--border-color);
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            padding: 24px;
+            background: var(--bg-section);
+            border-radius: 8px;
+            border-top: 3px solid var(--spain-red);
+        }
+
+        .flag-es {
+            display: inline-block;
+            margin-right: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .legal-container {
+                padding: 40px 20px;
+            }
+            
+            .page-title {
+                font-size: 1.8rem;
+            }
+            
+            .article-header {
+                font-size: 1.2rem;
+                flex-direction: column;
+                gap: 4px;
+            }
+            
+            .sub-clause {
+                margin-left: 20px;
+            }
+            
+            .header-logo {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .brand-text {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Enlaces */
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--link-color);
+            transition: all 0.2s;
+        }
+
+        a:hover {
+            border-bottom-style: solid;
+            background: rgba(0, 114, 255, 0.05);
+        }
+
+        /* Secciones especiales */
+        .warning-text {
+            color: var(--warning-color);
+            font-weight: 500;
+        }
+
+        .indent-block {
+            margin-left: 40px;
+            padding: 16px;
+            background: var(--bg-section);
+            border-radius: 8px;
+            margin-top: 16px;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="legal-header">
+        <div class="header-logo-container">
+            <img src="https://raw.githubusercontent.com/estelarlatam/website/refs/heads/main/resources/logo-oficial-de-estelar-latam.png" alt="Estelar Latam Logo" class="header-logo">
+            <div class="brand-text">ESTELAR <span>LATAM</span></div>
+        </div>
+        <h1 class="page-title">Términos de Servicio</h1>
+    </header>
+
+    <main class="legal-container">
+        
+        <div class="last-updated">
+            <div class="spain-badge">
+                <span class="flag-es">🇪🇸</span> Ley Española y Europea Aplicable
+            </div>
+            <br>
+            Última actualización: 31 de Enero de 2026<br>
+            Vigente para todos los usuarios de Estelar Latam<br>
+            <strong>Sede: Pamplona, España</strong>
+        </div>
+
+        <!-- ARTÍCULO 1 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 1</span>
+                <span class="article-title">(Definiciones y Alcance)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estos Términos de Servicio (en adelante, los "Términos") establecen las condiciones jurídicas vinculantes entre <strong>Estelar Latam</strong>, sociedad constituida conforme a las leyes del Reino de España, con domicilio social en <strong>Pamplona, Navarra, España</strong>, operadora de la plataforma digital accesible a través del dominio <strong>estelarlatam.com</strong> y aplicaciones móviles asociadas (en conjunto, "Estelar Latam" o la "Plataforma"), y cualquier persona natural o jurídica que acceda, descargue o utilice los servicios ofrecidos.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    Las siguientes definiciones tendrán el significado que se les atribuye a lo largo de todo este documento legal:
+                </p>
+
+                <ul class="definition-list">
+                    <li>
+                        <span class="term">"Estelar Latam":</span> Plataforma tecnológica radicada en España dedicada a la creación, gestión y distribución de contenido audiovisual generado mediante avatares virtuales, streaming en vivo, y servicios conexos de entretenimiento digital dirigidos al mercado latinoamericano y europeo.
+                    </li>
+                    <li>
+                        <span class="term">"Usuario Creador":</span> Persona física mayor de edad que utiliza Estelar Latam para generar, transmitir o distribuir Contenido de Streaming mediante un Avatar Virtual, ya sea en modalidad de cuenta vinculada o invitado.
+                    </li>
+                    <li>
+                        <span class="term">"Usuario Espectador":</span> Persona física que accede al Contenido de Streaming generado por terceros dentro de la Plataforma, interactúa mediante sistemas de mensajería o donaciones, y adquiere Bienes Digitales.
+                    </li>
+                    <li>
+                        <span class="term">"Avatar Virtual":</span> Representación gráfica tridimensional o bidimensional generada por software, operada mediante captura de movimiento facial, sistemas de rigging o animación manual, que representa al Usuario Creador durante la transmisión de contenido.
+                    </li>
+                    <li>
+                        <span class="term">"Contenido de Streaming":</span> Cualquier transmisión de datos en tiempo real o grabada que incluya audio, video, metadata de animación de avatares, superposiciones gráficas, música sincronizada y mensajes de chat integrados transmitidos a través de Estelar Latam.
+                    </li>
+                    <li>
+                        <span class="term">"Estelas":</span> Moneda virtual de uso exclusivo dentro del ecosistema de Estelar Latam, regulada conforme a la normativa española de medios de pago y servicios de dinero electrónico.
+                    </li>
+                </ul>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    El acceso a funcionalidades específicas de Estelar Latam puede encontrarse sujeto a términos adicionales particulares (en adelante, "Términos Individuales"). En caso de conflicto entre estos Términos generales y los Términos Individuales, prevalecerán las disposiciones de estos últimos respecto al alcance específico que regulan.
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 2 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 2</span>
+                <span class="article-title">(Elegibilidad y Registro de Cuenta)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Para constituir una cuenta válida en Estelar Latam, el solicitante deberá cumplir de forma acumulativa: (a) tener capacidad legal plena para contratar según la legislación española o de su país de residencia habitual; (b) no haber sido previamente suspendido de forma definitiva de la Plataforma por violación grave de estos Términos; (c) completar el proceso de verificación de identidad (KYC) cuando sea requerido por el Reglamento (UE) 2015/847 sobre prevención de blanqueo de capitales.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    Estelar Latam reconoce dos métodos de autenticación inicial:
+                </p>
+
+                <div class="sub-clause">
+                    <span class="sub-clause-label">a)</span>
+                    <strong>Registro Vinculado:</strong> El Usuario autoriza a Estelar Latam a acceder a información básica de perfil de plataformas compatibles (X/Twitter, Discord, Google, Apple ID). Este método habilita funcionalidades completas de monetización sujetas a retenciones fiscales conforme al IRNR (Impuesto sobre la Renta de No Residentes) español cuando aplique.
+                </div>
+
+                <div class="sub-clause">
+                    <span class="sub-clause-label">b)</span>
+                    <strong>Registro Temporal:</strong> Modalidad de acceso limitado para visualización de contenido público sin creación de perfil persistente. Las funciones de monetización quedan deshabilitadas hasta completar el proceso (a).
+                </div>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    El Usuario garantiza que toda información proporcionada es veraz, exacta y actual. La detectación de datos falsos constituirá causa inmediata de terminación unilateral por parte de Estelar Latam, con domicilio en Pamplona, sin perjuicio de acciones legales por daños y perjuicios ante los Juzgados y Tribunales de Navarra.
+                </p>
+
+                <div class="eu-notice">
+                    <p>
+                        <strong>Conformidad Europea:</strong> Los menores de dieciséis (16) años no podrán utilizar Estelar Latam para actividades de monetización. Para usuarios entre trece (13) y dieciséis (16) años residentes en la Unión Europea, se requerirá consentimiento verificable del titular de la patria potestad conforme al artículo 8 del Reglamento (UE) 2016/679 (GDPR).
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 3 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 3</span>
+                <span class="article-title">(Gestión de Identidad Digital y Avatar)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estelar Latam, con sede operativa en Pamplona, pone a disposición un repositorio de activos tridimensionales pre-diseñados (en adelante, "Activos Base") sujetos a licencia no exclusiva. El Usuario Creador podrá personalizar dichos activos siempre que dichas modificaciones no infrinjan derechos de propiedad intelectual de terceros ni violen los estándares comunitarios de contenido establecidos por la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE).
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    En caso de importar un Avatar Virtual creado externamente ("Avatar Externo"), el Usuario declara bajo juramento de buena fe que:
+                </p>
+
+                <div class="indent-block">
+                    (i) Posee los derechos legales necesarios para la utilización, reproducción y distribución pública del modelo tridimensional, texturas y sistemas de rigging, conforme a la Ley de Propiedad Intelectual española (Real Decreto Legislativo 1/1996);<br>
+                    (ii) El Avatar Externo no contiene elementos rastreables hasta obras protegidas por copyright sin licencia válida;<br>
+                    (iii) La apariencia no pretende suplantar la identidad de personas reales sin consentimiento expreso (prohibición de deepfakes no consensuados conforme al Reglamento (UE) 2024/1689 de Inteligencia Artificial).
+                </div>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    Se establece expresamente que la titularidad de los Activos Base permanece en todo momento con Estelar Latam, sociedad española con domicilio en Pamplona, o sus licenciantes. Cualquier derivado creado mediante combinación de elementos base será considerado una obra colectiva donde el Usuario Creador retiene derechos de autor sobre las contribuciones originales, pero otorga a Estelar Latam una licencia mundial, sublicenciable, libre de regalías y perpetua para almacenar, reproducir y distribuir dicho contenido a través de la infraestructura de la Plataforma.
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 4 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 4</span>
+                <span class="article-title">(Transmisión y Distribución de Contenido)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    El Usuario Creador es el único responsable del contenido que transmita desde o hacia territorio español o latinoamericano. Queda prohibida la transmisión de material que: (a) incite al odio o violencia contra grupos protegidos (artículo 510 del Código Penal español); (b) muestre explícitamente actos sexuales no consensuados o contenido pornográfico de menores (artículos 183 y 189 del Código Penal); (c) promueva conductas de automutilación; (d) revele información privada de terceros sin consentimiento.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    Respecto a la clasificación por edades, todo contenido transmitido desde la infraestructura situada en España debe mantenerse dentro de los parámetros establecidos para rating "Adolescente" (13+) según el Sistema de Clasificación de Videojuegos y Software de Entretenimiento de la Administración General del Estado. El contenido que requiera clasificación "Adulto" (18+) deberá estar geolocalizado y restringido conforme al régimen legal de audiovisuales español (Ley 7/2010, de 31 de marzo).
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    Estelar Latam se reserva el derecho de monitorear, revisar o moderar contenido cuando sea requerido por autoridades españolas (Policía Nacional, Guardia Civil, Comisión Nacional de los Mercados y la Competencia) conforme a la Ley de Servicios Digitales (UE) 2022/2065 (DSA). El Usuario Creador autoriza expresamente el análisis algorítmico del contenido para determinación de idoneidad en promociones de la plataforma.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">4.</span>
+                    El Usuario Creador otorga a Estelar Latam, domiciliada en Pamplona, una licencia no exclusiva para utilizar clips de duración no mayor a treinta (30) segundos de sus transmisiones con fines promocionales en redes sociales oficiales y material educativo, siempre que dicho uso no implique endoso comercial directo sin consentimiento previo por escrito ante la sede corporativa en España.
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 5 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 5</span>
+                <span class="article-title">(Economía Digital y Monetización)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estelar Latam facilita un ecosistema de microtransacciones donde los Usuarios Espectadores pueden adquirir "Estelas" (moneda virtual propietaria de Estelar Latam S.L., sociedad española) mediante entidades de pago autorizadas y registradas en el Banco de España conforme a la Ley 16/2009, de 13 de noviembre, de servicios de pago, para canjearlos por mensajes destacados, funcionalidades exclusivas o Bienes Digitales.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    El Usuario Creador participante en el Programa de Socios tiene derecho a recibir distribución de ingresos calculada sobre el valor bruto de Estelas recibidas, sujeta a:
+                </p>
+
+                <div class="indent-block">
+                    • Comisión de plataforma Estelar Latam: 30% sobre valor nominal<br>
+                    • Retención fiscal conforme a convenios para evitar la doble imposición entre España y países latinoamericanos, y certificados de residencia fiscal presentados ante la Agencia Tributaria española (Hacienda)<br>
+                    • Comisiones de procesamiento SEPA o transferencias SWIFT a cuentas bancarias en territorio español o latinoamericano<br>
+                    • Umbral mínimo de retiro: €100 EUR acumulados conforme al artículo 36 del Reglamento (CE) 1781/2006
+                </div>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    Todas las transacciones de Estelas son definitivas y no reembolsables conforme a la doctrina del Tribunal Supremo español en materia de bienes virtuales, salvo defectos técnicos verificados de la Plataforma que resulten en duplicación de cargos no intencionados. El Usuario reconoce que la adquisición de bienes digitales no otorga derechos de propiedad sobre el activo subyacente, sino una licencia de uso personal dentro del ecosistema de Estelar Latam, sociedad española.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">4.</span>
+                    Queda terminantemente prohibida la reventa, intercambio o transferencia de Estelas o bienes digitales a terceros mediante sistemas externos (mercados grises), así como la utilización de métodos de pago obtenidos fraudulentamente. La detectación resultará en congelamiento inmediato de fondos y denuncia penal ante las autoridades españolas (Fiscalía Provincial de Navarra) por presunto fraude electrónico (artículo 248 del Código Penal).
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 6 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 6</span>
+                <span class="article-title">(Privacidad y Protección de Datos - RGPD/GDPR)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estelar Latam, con domicilio social en Pamplona (Navarra, España), es Responsable del Tratamiento de datos personales conforme al Reglamento (UE) 2016/679 (Reglamento General de Protección de Datos o RGPD) y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDPGDD). La recolección, procesamiento y almacenamiento se realiza conforme a la legislación española y de la Unión Europea.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    <strong>Datos Biométricos (Face Tracking):</strong> Conforme al Considerando 51 del RGPD, los datos de captura de movimiento facial procesados mediante la cámara del dispositivo se procesan localmente (client-side) y <strong>no son transmitidos ni almacenados en servidores de Estelar Latam ubicados en España</strong>, salvo cuando el Usuario active explícitamente "Mejora de Calidad", en cuyo caso únicamente se transmitirán puntos de referencia facial anonimizados (landmarks numéricos) para entrenamiento de modelos, con base legal en el artículo 9.2.a) del RGPD (consentimiento explícito).
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    Logs de chat y patrones de interacción pueden conservarse por hasta veinticuatro (24) meses para moderación y prevención de fraude, tras lo cual serán anonimizados o eliminados conforme al artículo 17 del RGPD ("Derecho al olvido") y el artículo 15 de la LOPDPGDD.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">4.</span>
+                    El Usuario tiene derecho a: acceder, rectificar, suprimir, limitar el tratamiento, y portar sus datos personales ejercitando dichos derechos ante el Delegado de Protección de Datos (DPO) de Estelar Latam mediante correo electrónico a: <a href="mailto:estelarlatam.oficial@gmail.com">estelarlatam.oficial@gmail.com</a> con asunto "Ejercicio Derechos RGPD - Pamplona", o mediante escrito dirigido a nuestra sede en Pamplona, Navarra, España.
+                </p>
+
+                <div class="eu-notice">
+                    <p>
+                        <strong>Autoridad de Control:</strong> El Usuario tiene derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, Jorge Juan 6, 28001 Madrid, o ante el <strong>Delegado de Protección de Datos del Gobierno de Navarra</strong>, si considera que el tratamiento no cumple la normativa aplicable.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 7 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 7</span>
+                <span class="article-title">(Suspensión y Terminación)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estelar Latam, sociedad española con domicilio en Pamplona, podrá suspender o cancelar definitivamente el acceso mediante notificación escrita (correo electrónico certificado o notificación push registrada) cuando: (a) Se detecte violación sustancial de estos Términos; (b) La información de registro resulte falsa; (c) El Usuario permanezca inactivo por más de 365 días con saldo positivo no reclamado; (d) Se reciban órdenes judiciales válidas de los Juzgados de Primera Instancia de Pamplona u otras autoridades españolas competentes.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    En caso de terminación por violación de los Términos (causa atribuible al Usuario), todos los Bienes Digitales asociados a la cuenta quedarán inmediatamente inaccesibles sin derecho a compensación económica conforme a la doctrina de los contratos de adhesión en plataformas digitales. El saldo pendiente de pago al Usuario Creador será liquidado conforme al calendario de pagos vigente previsto en el artículo 5, mediante transferencia bancaria a entidad radicada en España o en el extranjero con costes a cargo del beneficiario.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    El Usuario tiene derecho a eliminar voluntariamente su cuenta mediante "Baja Definitiva" en configuración de seguridad, procedimiento que se rige por el artículo 17 del RGPD (derecho a la supresión). Dicha acción es irreversible y conlleva la pérdida permanente de: historial de transmisiones no exportado previamente, Bienes Digitales acumulados, relaciones de seguimiento (followers), y saldo de Estelas no consumidos ni transferidos a métodos de pago externos antes de la solicitud de baja.
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 8 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 8</span>
+                <span class="article-title">(Limitación de Responsabilidad)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estelar Latam se proporciona "tal cual" (as-is) conforme a la doctrina española sobre servicios de la sociedad de la información. No se garantiza que el servicio sea ininterrumpido o libre de errores, excluyéndose las garantías no pactadas expresamente conforme al artículo 1255 del Código Civil español y la Ley 7/1998, de 13 de abril, sobre condiciones generales de la contratación.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    En ningún caso Estelar Latam, sociedad con domicilio social en Pamplona, sus administradores, empleados o colaboradores serán responsables por daños indirectos, lucro cesante, daño moral o perjuicios emergentes resultantes del uso o imposibilidad de uso de la Plataforma, con los límites establecidos en el artículo 110 del Real Decreto Legislativo 1/2007, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    La responsabilidad agregada total de Estelar Latam no excederá el monto que el Usuario haya abonado durante los seis (6) meses inmediatamente anteriores, con el límite máximo establecido por la normativa española de consumo (Ley General de Consumo).
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 9 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 9</span>
+                <span class="article-title">(Legislación Aplicable y Resolución de Controversias)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    Estos Términos se regirán e interpretarán de acuerdo con las <strong>leyes del Reino de España</strong>, específicamente las normas del Código Civil, Ley de Enjuiciamiento Civil, y normativa específica de servicios de la sociedad de la información, sin perjuicio de la aplicación del Derecho de la Unión Europea en materia de protección de consumidores y datos personales. Para cualquier litigio derivado de la interpretación o ejecución de estos Términos, las partes se someten expresamente a los <strong>Juzgados y Tribunales de Pamplona (Navarra), España</strong>, renunciando expresamente a cualquier otro fuero que pudiera corresponderles.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    <strong>Resolución Alternativa de Conflictos (RAL):</strong> Conforme a la Directiva 2013/11/UE y la Ley 7/2017, de 2 de noviembre, de arbitraje del Reino de España, y sin perjuicio de la competencia jurisdiccional atribuida a los Juzgados de Pamplona, las partes podrán acudir previamente a:
+                </p>
+
+                <div class="sub-clause">
+                    <span class="sub-clause-label">a)</span>
+                    <strong>Comisión Nacional de los Mercados y la Competencia (CNMC)</strong> para reclamaciones sobre servicios digitales.
+                </div>
+
+                <div class="sub-clause">
+                    <span class="sub-clause-label">b)</span>
+                    <strong>Arbitraje de Consumo:</strong> Los consumidores residentes en la Unión Europea podrán utilizar la Plataforma ODR (Online Dispute Resolution) de la Comisión Europea accesible en <em>ec.europa.eu/odr</em>.
+                </div>
+
+                <div class="sub-clause">
+                    <span class="sub-clause-label">c)</span>
+                    <strong>Mediación:</strong> Las partes acuerdan someter sus disputas, previamente a la vía judicial, al Centro de Mediación de Navarra (C/Merced, 4, 31001 Pamplona) conforme a su Reglamento de Arbitraje y Mediación.
+                </div>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    Notwithstanding lo anterior, Estelar Latam podrá demandar ante los Juzgados de Primera Instancia de Pamplona para obtener medidas cautelares provisionales urgentes (artículo 727 de la Ley de Enjuiciamiento Civil española) con el fin de proteger derechos de propiedad intelectual o confidencialidad.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">4.</span>
+                    Para usuarios residentes fuera de la Unión Europea pero que utilizan servicios prestados desde España, se aplicarán las leyes españolas en lo no previsto por convenios internacionales, siempre garantizando el nivel de protección del RGPD para datos personales.
+                </p>
+            </div>
+        </article>
+
+        <!-- ARTÍCULO 10 -->
+        <article>
+            <h2 class="article-header">
+                <span class="article-number">Artículo 10</span>
+                <span class="article-title">(Disposiciones Generales)</span>
+            </h2>
+            
+            <div class="article-content">
+                <p class="clause">
+                    <span class="clause-number">1.</span>
+                    <strong>Modificaciones:</strong> Estelar Latam se reserva el derecho de modificar estos Términos conforme a la Ley 34/2002 (LSSI-CE). Los cambios materiales entrarán en vigor treinta (30) días después de su publicación en <strong>estelarlatam.com/legal</strong>, con notificación por correo electrónico al domicilio virtual del Usuario. El uso continuado después de dicho período constituirá aceptación.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">2.</span>
+                    <strong>Severidad:</strong> Si alguna disposición fuese declarada inválida por los Tribunales de Pamplona o de la Audiencia Provincial de Navarra, dicha disposición será eliminada manteniendo plena vigencia el resto del documento, interpretándose de buena fe conforme al artículo 1288 del Código Civil español.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">3.</span>
+                    <strong>Cesión:</strong> El Usuario no podrá ceder estos Términos sin consentimiento previo por escrito. Estelar Latam podrá ceder libremente en contexto de fusión, adquisición o venta de activos, notificando al Usuario conforme a la legislación española de protección de datos.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">4.</span>
+                    <strong>Relación entre partes:</strong> Nada en estos Términos constituye relación laboral o de dependencia. El Usuario Creador actúa como contratista independiente (TRADE) y es exclusivamente responsable de sus obligaciones fiscales ante la Agencia Tributaria española (modelo 111, 115 o 179 según corresponda) o haciendas locales latinoamericanas.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">5.</span>
+                    <strong>Fuerza mayor:</strong> Se regirá por el artículo 1105 del Código Civil español. Ninguna parte será responsable por incumplimiento resultante de causas fuera de su control razonable (pandemias declaradas por OMS, huelgas generales, bloqueos internacionales, o catástrofes naturales en la zona de Pamplona o centros de datos).
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">6.</span>
+                    <strong>Notificaciones:</strong> Para cualquier consulta legal, notificación formal o ejercicio de derechos relacionados con estos Términos, el único canal oficial es: <a href="mailto:estelarlatam.oficial@gmail.com">estelarlatam.oficial@gmail.com</a>. Comunicaciones presenciales se podrán realizar en nuestra sede administrativa en Pamplona, previa cita. Se considerará válida cualquier notificación remitida al correo electrónico registrado en la cuenta del Usuario.
+                </p>
+
+                <p class="clause">
+                    <span class="clause-number">7.</span>
+                    <strong>Idioma:</strong> El idioma oficial de estos Términos es el español. En caso de discrepancia entre versiones traducidas, prevalecerá el texto en español conforme a la sede española de la empresa en Pamplona.
+                </p>
+            </div>
+        </article>
+
+        <!-- DECLARACIÓN FINAL -->
+        <article>
+            <div class="highlight-box" style="background: #e7f3ff; border-left-color: #0072ff; margin-top: 60px;">
+                <p style="color: #004085; font-weight: 600;">
+                    Al hacer clic en "Acepto", descargar la aplicación Estelar Latam, crear una cuenta o acceder a la Plataforma desde territorio español, latinoamericano o cualquier otra jurisdicción, usted reconoce que ha leído, comprendido y acepta quedar vinculado por estos Términos de Servicio, la Política de Privacidad disponible en estelarlatam.com/privacy, y la normativa española y europea aplicable. Si no está de acuerdo, debe cesar inmediatamente el uso de la Plataforma y comunicarlo a estelarlatam.oficial@gmail.com.
+                </p>
+            </div>
+
+            <div class="eu-notice">
+                <p>
+                    <strong>Representante Legal en la UE:</strong> Estelar Latam actúa como representante propio conforme al artículo 27 del RGPD, siendo el punto de contacto principal para autoridades de control y usuarios: Domicilio social en Pamplona, Navarra, España; Correo: estelarlatam.oficial@gmail.com.
+                </p>
+            </div>
+        </article>
+
+        <footer class="legal-footer">
+            <div class="contact-info">
+                <strong>ESTELAR LATAM</strong><br>
+                <span style="font-size: 1.2rem; margin: 10px 0; display: inline-block;">🇪🇸 ESPAÑA</span><br>
+                Domicilio social: <strong>Pamplona, Navarra, España</strong><br>
+                Correo oficial: <a href="mailto:estelarlatam.oficial@gmail.com">estelarlatam.oficial@gmail.com</a><br>
+                Sitio web: <a href="https://estelarlatam.com">www.estelarlatam.com</a><br>
+                <br>
+                <span style="font-size: 0.85rem; color: #666;">
+                Representante legal y Delegado de Protección de Datos (DPO):<br>
+                Contacto: estelarlatam.oficial@gmail.com | Sede: Pamplona<br>
+                Registro Mercantil de Navarra: [Número pendiente de inscripción]<br>
+                NIF/CIF: [Número fiscal español]
+                </span>
+            </div>
+            <p style="margin-top: 30px; font-size: 0.9rem; color: #999;">
+                © 2026 Estelar Latam. Todos los derechos reservados.<br>
+                <span style="font-size: 0.8rem;">Regulado por la normativa española de Servicios Digitales (Ley 7/2022 transposición DSA) y la AEPD</span><br>
+                <span style="font-size: 0.75rem; margin-top: 10px; display: block;">Sede operativa: Pamplona Iruña, Reino de España - Europa</span>
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
